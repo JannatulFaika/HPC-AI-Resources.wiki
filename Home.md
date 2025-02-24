@@ -90,7 +90,7 @@ A browser window will open with Jupyter Notebook.
 ## 🐳 Step 5: Using Docker (No Installations Needed!)
 If you don’t want to install anything, use **Docker**, which runs everything in a self-contained environment.
 
-1. Download and install Docker from [[Docker Get Started](https://www.docker.com/get-started)](https://www.docker.com/get-started)
+1. Download and install Docker from [Docker Get Started](https://www.docker.com/get-started)
 2. Open **Command Prompt (Windows)** or **Terminal (Mac/Linux)** and type:
    ```sh
    docker run -p 8888:8888 tensorflow/tensorflow:latest-jupyter
