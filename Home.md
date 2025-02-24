@@ -24,7 +24,7 @@ We'll go step by step to make this easy!
 Python is a programming language we will use to build DNNs.
 
 ### **Windows/macOS/Linux:**
-1. Go to [[Python Downloads](https://www.python.org/downloads/)](https://www.python.org/downloads/)
+1. Go to [Python Downloads](https://www.python.org/downloads/)
 2. Click **Download** and install Python. Make sure to check the box that says _Add Python to PATH_.
 3. To check if Python is installed, open **Command Prompt (Windows)** or **Terminal (Mac/Linux)** and type:
    ```sh
@@ -117,9 +117,9 @@ Try these to test your setup:
 
 ---
 ## 📚 Additional Resources
-- [[Python Official Website](https://www.python.org/)](https://www.python.org/)
-- [[TensorFlow Documentation](https://www.tensorflow.org/)](https://www.tensorflow.org/)
-- [[Jupyter Notebook Guide](https://jupyter.org/)](https://jupyter.org/)
+- [Python Official Website](https://www.python.org/)
+- [TensorFlow Documentation](https://www.tensorflow.org/)
+- [Jupyter Notebook Guide](https://jupyter.org/)
 
 ---
 ## ✅ What’s Next?
