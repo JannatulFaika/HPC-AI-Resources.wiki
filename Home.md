@@ -30,6 +30,11 @@ Python is a programming language we will use to build DNNs.
    ```sh
    python --version
    ```
+   You may see an error message if you are a linux user that your system does not have python installed as a recognized command then 
+type:
+   ```sh
+   python3 --version
+   ```
    You should see something like `Python 3.10.5` (or a similar version).
 
 ---
@@ -38,13 +43,14 @@ A virtual environment keeps your AI tools separate from other programs on your c
 
 1. Open **Command Prompt (Windows)** or **Terminal (Mac/Linux)** and type:
    ```sh
-   pip install virtualenv
-   ```
-2. Create a new virtual environment:
-   ```sh
    python -m venv dnn_env
    ```
-3. Activate it:
+   If that doesn't work, try:
+     ```sh
+     python3 -m venv dnn_env
+     ```
+   
+2. Activate the virtual environment:
    - **Windows:**  
      ```sh
      dnn_env\Scripts\activate
@@ -52,9 +58,12 @@ A virtual environment keeps your AI tools separate from other programs on your c
    - **Mac/Linux:**  
      ```sh
      source dnn_env/bin/activate
+3. If python -m venv gives an error, install the missing package:
+     ```sh
+     sudo apt install python3-venv
      ```
 
-When it's activated, you'll see `(dnn_env)` before your commands.
+✅ When it's activated, you'll see `(dnn_env)` before your commands.
 
 ---
 ## 📦 Step 3: Install TensorFlow and Other Tools
