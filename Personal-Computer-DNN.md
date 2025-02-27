@@ -4,9 +4,8 @@ Welcome to the ultimate hands-on workshop where you’ll learn how to build and 
 
 ---
 
-## 🎯 Workshop Goal
-By the end of this workshop, you’ll:
-
+## 🟥🖥️ What You’ll Learn 🎓
+🟥Removed a line to imitate the intro workshop
 ✅ Understand what a Deep Neural Network (DNN) is and how it works.  
 ✅ Build your own simple DNN to predict outputs from input data.  
 ✅ Learn how to train the DNN using real-world data.  
