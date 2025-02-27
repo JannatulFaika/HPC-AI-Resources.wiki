@@ -6,6 +6,7 @@ Welcome to the ultimate hands-on workshop where you’ll learn how to build and 
 
 ## 🟥🖥️ What You’ll Learn 🎓
 🟥Removed a line to imitate the intro workshop
+
 ✅ Understand what a Deep Neural Network (DNN) is and how it works.  
 ✅ Build your own simple DNN to predict outputs from input data.  
 ✅ Learn how to train the DNN using real-world data.  
@@ -13,7 +14,13 @@ Welcome to the ultimate hands-on workshop where you’ll learn how to build and 
 ✅ Visualize the training process and the results.  
 
 ---
+## 🟥🛠️ What You’ll Need 🧰
+🟥Added the points below
+ - A computer (Windows, macOS, or Linux). 💻
+ - Google Colab (no installation required!). 🌐
+ - Curiosity and enthusiasm for AI! 🤩
 
+---
 ## 🧠 What is a Deep Neural Network (DNN)?
 A **Deep Neural Network (DNN)** is a type of machine learning model designed to recognize patterns. It is made up of **layers of neurons**, which are simple mathematical functions that process data. Each neuron receives an input, processes it, and passes the result to the next neuron in the network.
 
@@ -51,6 +58,7 @@ Below is a simple diagram of a **Deep Neural Network (DNN)**:
 |     Output       |  <-- Output layer (Final prediction result)
 +------------------+
 ```
+🟥 Removed the layers explanation
 
 ---
 
