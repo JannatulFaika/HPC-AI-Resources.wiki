@@ -48,9 +48,12 @@ A virtual environment keeps your AI tools separate from other programs on your c
    If that doesn't work, try:
      ```sh
      python3 -m venv dnn_env
-     ```
-   
-2. Activate the virtual environment:
+
+2. If python -m venv gives an error, install the missing package:
+     ```sh
+     sudo apt install python3-venv
+     ```       
+3. Activate the virtual environment:
    - **Windows:**  
      ```sh
      dnn_env\Scripts\activate
@@ -58,10 +61,7 @@ A virtual environment keeps your AI tools separate from other programs on your c
    - **Mac/Linux:**  
      ```sh
      source dnn_env/bin/activate
-3. If python -m venv gives an error, install the missing package:
-     ```sh
-     sudo apt install python3-venv
-     ```
+
 
 ✅ When it's activated, you'll see `(dnn_env)` before your commands.
 
@@ -71,13 +71,13 @@ Now, let’s install the tools needed for building a DNN.
 ```sh
 pip install tensorflow scikit-learn pandas matplotlib
 ```
-✅ These tools help with:
-- **TensorFlow** - Building AI models
-- **scikit-learn** - Handling data
-- **pandas** - Managing datasets
-- **matplotlib** - Making charts
+✅ What are these for?
+- **TensorFlow** → Builds AI models 🧠
+- **scikit-learn** → Helps with data 📊
+- **pandas** → Manages big tables of data 📄
+- **matplotlib** → Draws charts 📈
 
-Check if TensorFlow is installed by running:
+Check if TensorFlow is installed:
 ```sh
 python -c "import tensorflow as tf; print(tf.__version__)"
 ```
@@ -86,6 +86,8 @@ If you see a version number, you’re all set!
 ---
 ## 📂 Step 4: Install Jupyter Notebook (Optional but Useful)
 Jupyter Notebook lets you write and run Python code interactively.
+
+1. Open Command Prompt (Windows) or Terminal (Mac/Linux) and type:
 ```sh
 pip install jupyter
 ```
@@ -100,7 +102,8 @@ A browser window will open with Jupyter Notebook.
 If you don’t want to install anything, use **Docker**, which runs everything in a self-contained environment.
 
 1. Download and install Docker from [Docker Get Started](https://www.docker.com/get-started)
-2. Open **Command Prompt (Windows)** or **Terminal (Mac/Linux)** and type:
+2. After installing Docker, open Command Prompt (Windows) or Terminal (Mac/Linux) and type:
+
    ```sh
    docker run -p 8888:8888 tensorflow/tensorflow:latest-jupyter
    ```
