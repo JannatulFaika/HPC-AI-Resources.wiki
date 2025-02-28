@@ -106,18 +106,19 @@ model = keras.Sequential([
 ])
 
 # Compile the model with an optimizer and a loss function
+optimizer = tf.keras.optimizers.SGD(learning_rate=0.001) # specifing the learning_rate=0.001 sets small, stable steps for better accuracy
 model.compile(optimizer='sgd', loss='mse')  # 'sgd' is the method for updating the model's learning
 ```
 
 Click **Run** to build the model.
-
+🟥Added a line in the code to get the desirable output
 ---
 ### 🎓 Step 5: Train the Model
 Next, we’ll **train the model** on our data. Training means the model will **learn the patterns** in the data over several **epochs** (iterations).
 
 ```python
 # Train the model for 100 epochs (iterations)
-history = model.fit(X, y, epochs=100, verbose=0)  # The model learns over 100 iterations
+history = model.fit(X, y, epochs=1000, verbose=0)  # The model learns over 1000 iterations
 ```
 
 Click **Run** to start training.
@@ -143,7 +144,7 @@ Now that the model is trained, let’s see how well it predicts. We’ll give it
 
 ```python
 # Ask the model to predict the output for input 11
-prediction = model.predict([11])
+prediction = model.predict(np.array([11]))
 print("Predicted Output for Input 11:", prediction[0][0])
 ```
 
