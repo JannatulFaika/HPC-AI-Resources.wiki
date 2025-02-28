@@ -110,8 +110,8 @@ optimizer = tf.keras.optimizers.SGD(learning_rate=0.001) # specifing the learnin
 model.compile(optimizer='sgd', loss='mse')  # 'sgd' is the method for updating the model's learning
 ```
 
-Click **Run** to build the model.
-🟥Added a line in the code to get the desirable output
+Click **Run** to build the model.🟥Added a line in the code to get the desirable output
+
 ---
 ### 🎓 Step 5: Train the Model
 Next, we’ll **train the model** on our data. Training means the model will **learn the patterns** in the data over several **epochs** (iterations).
