@@ -147,7 +147,7 @@ prediction = model.predict([11])
 print("Predicted Output for Input 11:", prediction[0][0])
 ```
 
-Click **Run** to get the prediction.
+Click **Run** to get the prediction. 🟥Removed a line here
 
 ---
 
