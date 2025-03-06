@@ -25,12 +25,35 @@ Welcome to the ultimate hands-on workshop where you’ll learn how to build and 
 A **Deep Neural Network (DNN)** is a type of machine learning model designed to recognize patterns. It is made up of **layers of neurons**, which are simple mathematical functions that process data. Each neuron receives an input, processes it, and passes the result to the next neuron in the network.
 
 ### Here are some key terms to understand before we dive into the code:
-- **Neuron**: A mathematical function that takes an input, applies a transformation (like multiplying by a weight), and sends an output.
-- **Layer**: A collection of neurons working together. A DNN typically has multiple layers:
-  - **Input Layer**: The first layer that takes in raw data (like an image or a number).
-  - **Hidden Layers**: Layers in between the input and output layers that learn complex patterns in the data.
-  - **Output Layer**: The final layer that gives the predicted result (like a classification or numerical output).
-- **Activation Function**: A mathematical operation that helps the network learn non-linear patterns. A common function is **ReLU (Rectified Linear Unit)**.
+### What is a Neuron?
+A neuron is the basic unit of a neural network. It receives input, processes it, and sends output to the next neuron. Think of it like a brain cell that helps in decision-making!
+
+### Comparing Human Brain with Neural Network
+
+*Caption: Comparing Human Brain with Neural Network*  
+
+### Why Use a Deep Neural Network?
+DNNs are powerful models that can learn complex patterns in data. They are widely used in:
+
+- **Image Recognition** (Face ID, self-driving cars 🚗)
+- **Speech Recognition** (Siri, Alexa 🎙️)
+- **Medical Diagnosis** (Detecting diseases from X-rays 🏥)
+
+Even though the Iris dataset is simple, using a DNN will help you understand the basics of deep learning, preparing you for more advanced AI projects!
+
+## 🛠️ Key Terms in Deep Neural Networks
+| Term          | Meaning                                              | Example                            |
+|---------------|------------------------------------------------------|------------------------------------|
+| Model 🤖      | The AI brain that learns from data and makes predictions. | A trained model classifies flowers 🌸 |
+| Dense Layer 🏗️| A layer where every neuron connects to every neuron in the next layer. | A classroom where everyone communicates |
+| Epochs 🔄     | The number of times the model sees the entire dataset. | Practicing math 50 times to improve 📚 |
+| Optimizer ⚙️  | Adjusts weights to improve learning.                | Adjusting basketball shots to score more 🏀 |
+| Loss Function ❌ | Measures how wrong predictions are.               | A test score showing mistakes      |
+
+### 🖼️ Deep Neural Network Visual Representation
+
+*Caption: Comparing Human Brain with Neural Network*  
+
 ---
 
 ## 🖼️ Visualizing a Simple DNN
