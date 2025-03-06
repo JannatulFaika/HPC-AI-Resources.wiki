@@ -71,6 +71,8 @@ Below is a simple diagram of a **Deep Neural Network (DNN)**:
 ### 📦 Step 2: Install and Import Libraries
 First, let’s import the libraries we need. We will use **TensorFlow** for building the DNN and **NumPy** for handling data.
 
+[ChatGPT explanation for the code](https://chatgpt.com/share/67ca004a-fef4-800b-987e-671a30ff0cf1)
+
 ```python
 import tensorflow as tf  # For building deep neural networks
 from tensorflow import keras  # For simplifying the model creation
@@ -83,6 +85,8 @@ Click **Run** to load the libraries.
 ---
 ### 📊 Step 3: Prepare the Data
 We’ll create some simple data where the output is simply double the input. The **DNN** will learn this relationship.
+
+[ChatGPT explanation for the code](https://chatgpt.com/share/67ca0186-8ff4-800b-abe8-364590c0c133)
 
 ```python
 # Create simple data (X) and corresponding output (y)
@@ -97,6 +101,8 @@ Click **Run** to create the data.
 Now, let’s build our **neural network** using Keras. The model will have two layers:
 - **Hidden layer** with 10 neurons using the **ReLU** activation function.
 - **Output layer** with 1 neuron (predicting a single number).
+
+[ChatGPT explanation for the code](https://chatgpt.com/share/67ca01ed-4a18-800b-962c-934055588d31)
 
 ```python
 # Create a simple neural network model with two layers
@@ -116,6 +122,8 @@ Click **Run** to build the model.🟥Added a line in the code to get the desirab
 ### 🎓 Step 5: Train the Model
 Next, we’ll **train the model** on our data. Training means the model will **learn the patterns** in the data over several **epochs** (iterations).
 
+[ChatGPT explanation for the code](https://chatgpt.com/share/67ca025b-ade4-800b-bf43-6488eff2a594)
+
 ```python
 # Train the model for 100 epochs (iterations)
 history = model.fit(X, y, epochs=1000, verbose=0)  # The model learns over 1000 iterations
@@ -126,6 +134,8 @@ Click **Run** to start training.
 ---
 ### 📈 Step 6: Visualize Training Progress
 Let’s visualize how well the model is learning by plotting the **loss function**. The loss shows **how much error remains** in the model’s predictions.
+
+[ChatGPT explanation for the code](https://chatgpt.com/share/67ca02b2-d480-800b-808b-fd0613286131)
 
 ```python
 # Create a graph showing the loss (error) during training
@@ -142,6 +152,8 @@ Click **Run** to see the graph.
 ### 🔮 Step 7: Make Predictions
 Now that the model is trained, let’s see how well it predicts. We’ll give it an **input of 11** and check if it predicts **22** (since the relationship is simply output = input * 2).
 
+[ChatGPT explanation for the code](https://chatgpt.com/share/67ca0315-2c4c-800b-ac34-b964843c4115)
+
 ```python
 # Ask the model to predict the output for input 11
 prediction = model.predict(np.array([11]))
@@ -152,9 +164,66 @@ Click **Run** to get the prediction. 🟥Removed a line here
 
 ---
 
-## Let's see two more examples 
+##  🟥📌 Let's see two more examples
 
 
+## 📌 Example 1: Learning the Square Function
+
+
+[ChatGPT explanation for the code](https://chatgpt.com/share/67ca0397-4e18-800b-8160-0d41b77cee50)
+
+```python
+import tensorflow as tf  # TensorFlow for deep learning
+from tensorflow import keras  # Simplifies model building
+import numpy as np  # Handles numerical operations
+import matplotlib.pyplot as plt  # For visualizing training progress
+
+# Modify the dataset to learn the square function 
+X = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], dtype=float)  # Input data
+y = X ** 2  # Output is the square of the input
+
+# Create a new model
+model = keras.Sequential([
+    keras.layers.Dense(10, activation='relu', input_shape=(1,)),  # Hidden layer with 10 neurons
+    keras.layers.Dense(1)  # Output layer with 1 neuron
+])
+
+# Compile and train the model
+model.compile(optimizer='adam', loss='mse')  # Using Adam optimizer for better learning
+model.fit(X, y, epochs=100, verbose=0)  # Train for 100 iterations
+
+# Test the model with a new value
+prediction = model.predict([11])
+print("Predicted Output for Input 11:", prediction[0][0])  # Expected: Close to 121
+```
+
+---
+
+## 📌 Example 2: Learning the Half Function
+
+[ChatGPT explanation for the code](https://chatgpt.com/share/67ca0439-d548-800b-a911-e198620edd59)
+
+```python
+# Modify the dataset to learn the half function
+X = np.array([2, 4, 6, 8, 10, 12, 14, 16, 18, 20], dtype=float)  # Input data
+y = X / 2  # Output is half of the input
+
+# Create a new model
+model = keras.Sequential([
+    keras.layers.Dense(10, activation='relu', input_shape=(1,)),  # Hidden layer with 10 neurons
+    keras.layers.Dense(1)  # Output layer with 1 neuron
+])
+
+# Compile the model
+model.compile(optimizer='sgd', loss='mse')  # Using SGD optimizer for training
+
+# Train the model
+model.fit(X, y, epochs=100, verbose=0)  # Training with 100 epochs
+
+# Test the model with a new value
+prediction = model.predict([22])
+print("Predicted Output for Input 22:", prediction[0][0])  # Expected: Close to 11
+```
 
 ## 🟥 🎯 Quick Challenge 🏆
 
