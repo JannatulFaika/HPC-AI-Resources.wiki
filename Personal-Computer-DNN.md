@@ -152,6 +152,10 @@ Click **Run** to get the prediction. 🟥Removed a line here
 
 ---
 
+## Let's see two more examples 
+
+
+
 ## 🟥 🎯 Quick Challenge 🏆
 
 Try modifying the model to predict triple the input instead of double.
