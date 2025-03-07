@@ -27,7 +27,7 @@ Now that you’re logged in, let’s fire up your server! 🔥
 
 2️⃣ **Start Your Server! 🚀**  
     Then hit the big orange **Start** button to launch your server! 🎉  
-   *Important Note*: When you’re done or want to switch stacks, stop the server by going to **File > Hub Control Panel > Stop Server**.
+   **Note**: When you’re done or want to switch stacks, stop the server by going to **File > Hub Control Panel > Stop Server**.
 
 ### Step 3: Get to Work in JupyterHub 🏃‍♀️
 Your server is live—let’s explore! 🌍  
