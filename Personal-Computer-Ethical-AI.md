@@ -1,7 +1,7 @@
 # 🚀✨ PC: Ethical AI & Future Trends Workshop 🌍🤖
 ## 🎯 **Goal**
 
-🤖Artificial Intelligence (AI) is everywhere—from self-driving cars to job hiring, TikTok recommendations, and even medical diagnoses. But is AI always fair?
+🤖Artificial Intelligence (AI) is everywhere—from **self-driving cars** to **job hiring**, **TikTok recommendations**, and even "**medical diagnoses**. But is **AI always fair**?
 
 ---
 
