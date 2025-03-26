@@ -14,6 +14,7 @@
 ✅ Future trends in Ethical AI and responsible AI development 🌍 <br>
 
 ---
+
 ## 📚 **1. Key Terminologies in Ethical AI & HPC** 🔑
 ### 🌍 **Ethical AI**
 - AI that ensures **fairness, transparency, and accountability** in decision-making.
