@@ -103,6 +103,7 @@ for i, gender in enumerate(['Male', 'Female']):
 Now, let’s train AI with fair data by balancing the dataset.
 
 **➕🐍 Add a New Code Cell**
+
 1️⃣ Click + Code in the top left to add a new code cell.
 
 2️⃣ Copy and paste the following into the new code cell.
@@ -133,13 +134,14 @@ for i, gender in enumerate(['Male', 'Female']):
 ✅ Now, AI should treat males and females fairly! 🎉
 
 ## 🔍 3. How Does AI Become Unfair?
-AI learns from data, and if the data is biased, AI will also be biased!
+AI **learns from data**, and if the data is **biased**, AI will also be **biased**!
 
-🔍 Example: AI in Facial Recognition 😃📸
-AI recognizes faces based on thousands of photos.
-If it is only trained on photos of white people, it may struggle to recognize Black or Asian faces.
-This can cause problems—for example, wrongfully identifying someone in a crime case!
-✅ Solution: Train AI with diverse photos of people from different backgrounds.
+ **🔍 Example: AI in Facial Recognition 😃📸**
+ - AI **recognizes faces** based on thousands of photos.
+ - If it is **only trained on photos of white people**, it may **struggle** to recognize **Black or Asian faces**.
+ - This can **cause problems**—for example, **wrongfully identifying** someone in a crime case!
+
+✅ **Solution**: Train AI with **diverse** photos of people **from different backgrounds**.
 
 ## 🚀 4: Future of AI - Good or Bad?
 AI is getting better every day, but will it replace humans?
