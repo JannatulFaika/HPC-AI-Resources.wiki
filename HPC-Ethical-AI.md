@@ -141,11 +141,13 @@ model.to(device)
 print("Bias-aware Vision Transformer Model Loaded! 🚀 ")
 ```
 3️⃣ **Click Run (▶) and check the output!**
+
 ✅ Bias-aware Vision Transformer Model Loaded! Your ViT model is now ready for image
 classification. 🚀 🎉
 ### 🚀 Step 2: Train the Model with Ethical AI Constraints
 ### **➕ 🐍 Add a New Code Cell**
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.
+
 2️⃣ Copy and paste the following code:
 
 
@@ -172,18 +174,26 @@ print(f"Epoch {epoch+1}: Loss {running_loss:.4f}")
 print("Training Complete! 🚀 ")
 ```
 3️⃣ **Click Run (▶) and check the output!**
+
 ✅ Training Complete! Your Vision Transformer model has been trained for 5 epochs. 🚀 📊 🎉
+
 🎯 Challenge: What if you train longer—or too long? Try doubling the number of epochs or
 increasing the batch size. Does your model actually get better… or worse? 🤔 📉
+
 💡 Extra Tip: Edit `range(5)` in the training loop and `batch_size=512` in the DataLoader.
+
 ---
+
 ## 🏆 **4. Evaluating Model Fairness & Bias Mitigation**
 ### Evaluate Model Performance Across Demographics
 ### **➕ 🐍 Add a New Code Cell**
+
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.
+
 2️⃣ Copy and paste the following code:
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/
-67d3213c-6f40-8008-8452-6177d208a5a4)
+
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3213c-6f40-8008-8452-6177d208a5a4)
 ```python
 import numpy as np # Import NumPy for array operations
 from sklearn.metrics import accuracy_score, confusion_matrix # Import accuracy metric and
@@ -222,7 +232,9 @@ print("Fairness Evaluation Results:", fairness_results)
 3️⃣ **Click Run (▶) and check the output!**
 ✅ Fairness evaluation complete! You should now see accuracy metrics per sensitive attribute
 group. 📊 ⚖ 🎉
+
 ---
+
 ## 🎉 5. **Wrap-Up & Next Steps**
 🎯 Congratulations! You’ve just built and trained an **Ethical AI Model** using **HPC**! 🚀 <br>
 ✅ Loaded a **large-scale dataset (LAION-5B)** 📂 <br>
@@ -239,7 +251,9 @@ ai-principles-practices/)
 Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS) U.S. government
 program)
 🚀 Keep learning and see you at the next workshop! 🎉
+
 ---
+
 ### 📝 Workshop Feedback Survey
 Thanks for completing this workshop!🎆
 We'd love to hear what you think so we can make future workshops even better. 💡
