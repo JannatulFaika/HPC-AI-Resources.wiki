@@ -1,4 +1,4 @@
-# 🚀 ✨ HPC: Ethical AI & Future Trends on HPC Workshop! 🌟 ✨
+# 🚀 ✨ HPC: Ethical AI & Future Trends! 🌟 ✨
 ## 🎯 **Goal**
 📊 Learn how to develop **Ethical AI** models while leveraging **High-Performance
 Computing (HPC)** for large-scale training. We will use **The LAION-5B dataset**, one of the
