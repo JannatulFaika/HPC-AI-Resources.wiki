@@ -230,6 +230,7 @@ fairness_results = evaluate_fairness(y_pred, y_true, sensitive_attr)
 print("Fairness Evaluation Results:", fairness_results)
 ```
 3️⃣ **Click Run (▶) and check the output!**
+
 ✅ Fairness evaluation complete! You should now see accuracy metrics per sensitive attribute
 group. 📊 ⚖ 🎉
 
