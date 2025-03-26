@@ -7,27 +7,27 @@
 
 ## **📌 What You Will Learn 🧠💡**
 
-✅ What is Ethical AI?
-✅ How does AI bias happen?
-✅ How can we fix unfair AI?
-✅ Will AI take over jobs, or will it help humans?
+✅ **What is Ethical AI?** <br>
+✅ **How does AI bias happen?** <br>
+✅ **How can we fix unfair AI?** <br>
+✅ **Will AI take over jobs, or will it help humans?** <br>
 
-By the end of this session, you'll know how to detect bias in AI, make AI more ethical, and understand the future of AI! 🚀
+By the end of this session, you'll know how to **detect bias in AI, make AI more ethical**, and **understand the future of AI!** 🚀
 
 ---
 
 ## 🖼️ 1. Understanding Ethical AI
-Ethical AI means AI that is fair, transparent, and does not harm people. It should treat everyone equally and not make unfair decisions based on gender, race, or background.
+**Ethical AI** means AI that is **fair, transparent, and does not harm people**. It should treat everyone equally and not **make unfair decisions based on gender, race, or background**.
 
 **🔍 Example: AI in Hiring 👨‍💼👩‍💼**
- - A company uses AI to screen job applications. But the AI was trained on past hiring data, where the company mostly hired men.
- - Now, the AI unfairly rejects female applicants because it learned from biased data.
-❌ Problem: The AI is unethical because it reinforces discrimination.
-✅ Solution:
+ - A company uses **AI** to **screen job applications**. But the AI was trained on past hiring data, where the company mostly hired men.
+ - Now, the AI **unfairly rejects female applicants** because it learned from biased data.
+❌ **Problem**: The AI is **unethical** because it reinforces discrimination.
+**✅ Solution:**
 
- - Train the AI with diverse data, including men and women applicants.
- - Make AI explain why it rejects someone.
- - Have humans double-check AI decisions.
+ - Train the AI with **diverse** data, including men and women applicants.
+ - Make AI **explain** why it rejects someone.
+ - Have **humans** double-check AI decisions.
 
 ---
 
@@ -144,41 +144,52 @@ AI **learns from data**, and if the data is **biased**, AI will also be **biased
 ✅ **Solution**: Train AI with **diverse** photos of people **from different backgrounds**.
 
 ## 🚀 4: Future of AI - Good or Bad?
-AI is getting better every day, but will it replace humans?
+AI is **getting better every day**, but will it **replace humans**?
 
-Thought Experiment: Will AI Take Our Jobs?
-🤔 Ask students:
+**Thought Experiment: Will AI Take Our Jobs?**
 
-What jobs can AI help with?
-What jobs need human creativity and emotions?
-Mini Activity:
-Divide students into two groups:
-Team AI: List jobs AI can do better (e.g., data entry, self-driving cars).
-Team Humans: List jobs that need human skills (e.g., art, teaching, therapy).
-🚀 Conclusion:
-AI won't replace humans, but it will change jobs. We must train AI fairly and learn to work with AI!
+🤔 **Ask students:**
+
+ - What jobs can AI **help** with?
+ - What jobs need **human creativity and emotions**?
+
+**Mini Activity:**
+ - Divide students into two groups:
+    - **Team AI:** List jobs AI **can do better** (e.g., data entry, self-driving cars).
+    - **Team Humans:** List jobs that need **human skills** (e.g., art, teaching, therapy).
+
+**🚀 Conclusion:**
+
+AI **won't replace humans**, but it will **change jobs**. We must **train AI fairly** and **learn to work with AI!**
 
 ## 🎯 5. Wrap-Up & Next Steps
 🎉You now understand:
 
-✅ AI learns from past data, so it can inherit bias.
-✅ Bad data → Bad AI ❌, Good data → Fair AI ✅.
-✅ AI will not replace humans, but help us do tasks better.
 
-📌 Next Workshop: [🚀 Intro to HPC, AI & Jupyter](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-intro)
+✅ AI **learns from past data**, so it can **inherit bias**.
+
+✅ **Bad data → Bad AI ❌, Good data → Fair AI** ✅.
+
+✅ AI **will not replace humans**, but **help us** do tasks better.
+
+📌 **Next Workshop:** 🚀[Intro to HPC, AI & Jupyter](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-intro)
 
 ## 🔗 Additional AI Resources 📚
 [Google Colab: Getting Started](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)
-[Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)
-[AI for Beginners (Microsoft)](https://microsoft.github.io/AI-For-Beginners/?id=other-curricula)
-[Responsible AI by Microsoft](https://learn.microsoft.com/en-us/training/modules/embrace-responsible-ai-principles-practices/)
-🚀 Keep exploring AI and stay curious!
 
-🎉 That’s how we build Ethical AI for the Future! 🚀
+[Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)
+
+[AI for Beginners (Microsoft)](https://microsoft.github.io/AI-For-Beginners/?id=other-curricula)
+
+[Responsible AI by Microsoft](https://learn.microsoft.com/en-us/training/modules/embrace-responsible-ai-principles-practices/)
+
+🚀 Keep exploring AI and **stay curious**!
+
+🎉 **That’s how we build Ethical AI for the Future!** 🚀
 
 ## 📝 Workshop Feedback Survey
 Thanks for completing this workshop!🎆
 
 We'd love to hear what you think so we can make future workshops even better. 💡
 
-📌 [Survey link]
+📌 **[Survey link]**
