@@ -51,39 +51,41 @@ to computing tools like Jupyter for classroom use.<br>
 ## 🔍 **3. Hands-on: Loading a Large Dataset on HPC**
 We will use CSUSB’s High-Performance Computing (HPC) system to run our AI code. Follow
 these steps to access JupyterHub on HPC.
-## 🚀 **Step 1**: Log In to HPC with CI Logon 🔐
-Let’s get you authenticated! Here’s how:
-1️⃣ Go to the CI Logon Portal
-- Open [CI Logon](https://csusb-hpc.nrp-nautilus.io/) in your browser.
-- Click Sign in with CILogon
-2⃣ Select Your Identity Provider & Log In
-- Choose "California State University, San Bernardino" 🎓 from the dropdown.
-- Check "Remember this selection" to save time next login. ✅
-- Click Log On to proceed. 🚀
-## 🖥 **Step 2**: Launch Your JupyterHub Server
+
+### 🖥 **Step 1**: Launch Your JupyterHub Server
 Your HPC Jupyter environment is ready—let’s start coding!
-1️⃣ Check Out the Launcher Page
+
+1️⃣ Check Out the Launcher Page  
 - You’ll see several options like:
 - Notebook: Start a Jupyter Notebook (e.g., Python 3 🐍 ).
 - Console: Open a Python console for quick commands 📟 .
-- Other: Access Terminal, Text File, Markdown File, or Help 📚 .
-2⃣ Open a Notebook or File
+- Other: Access Terminal, Text File, Markdown File, or Help 📚 . 
+
+
+2️⃣ Open a Notebook or File 
 - Click Notebook → Python 3 (ipykernel) to start coding! ✍
-- You can also browse and open existing files. 📂
-3⃣ Run Your Code & Save Your Work
+- You can also browse and open existing files. 📂 
+
+
+3️⃣ Run Your Code & Save Your Work
 - Type your Python code and press Shift + Enter to run.
 - Save often to keep your work safe! 💾
+
+
 ❓ **Why Use 2 GPU Cores and RTX A5000?**
 We are working with **huge datasets** that require powerful GPUs for efficient computation.
-## 📂 Step 3: Load **LAION-5B**, a Massive Multimodal Dataset
+### 📂 Step 2: Load **LAION-5B**, a Massive Multimodal Dataset
 📸 **LAION-5B**
 - A massive dataset with **5 billion** image-text pairs.
 - Used for training **vision-language models** like CLIP.
 - Demands **high memory and computational power** for data processing.
 ### **➕ 🐍 Add a New Code Cell**
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.
-2⃣ Copy and paste the following code:
+
+2️⃣ Copy and paste the following code:
+
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d32091-ab88-8008-8f6de022ed28c630)
+
 ```python
 import torch # Import PyTorch for tensor operations and model training
 import torchvision # Import torchvision for dataset handling
@@ -112,17 +114,21 @@ pin_memory=True # Optimize memory usage when using a GPU
 # Print dataset statistics
 print(f"Dataset Loaded: LAION-5B with {len(train_dataset)} images")
 ```
-3⃣ **Click Run (▶) and check the output!**
+3️⃣ **Click Run (▶) and check the output!**
+
 ✅ Dataset Loaded Successfully! You should now see the number of images available in the
 LAION-5B dataset. 🖼 📊 🎉
+
 ---
+
 ## 🏗 **3. Building and Training a Deep Learning Model for Ethical AI**
-## 🚀 Step 1: Define a Bias-Aware Vision Transformer (ViT) Model
+### 🚀 Step 1: Define a Bias-Aware Vision Transformer (ViT) Model
 ### **➕ 🐍 Add a New Code Cell**
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.
-2⃣ Copy and paste the following code:
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d320de-a97c-8008-8699-
-cb158b0c191c)
+
+2️⃣ Copy and paste the following code:
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d320de-a97c-8008-8699-cb158b0c191c)
 ```python
 from transformers import ViTForImageClassification, ViTFeatureExtractor # Import ViT model
 and feature extractor
@@ -134,15 +140,16 @@ model.to(device)
 # Print confirmation message
 print("Bias-aware Vision Transformer Model Loaded! 🚀 ")
 ```
-3⃣ **Click Run (▶) and check the output!**
+3️⃣ **Click Run (▶) and check the output!**
 ✅ Bias-aware Vision Transformer Model Loaded! Your ViT model is now ready for image
 classification. 🚀 🎉
-## 🚀 Step 2: Train the Model with Ethical AI Constraints
+### 🚀 Step 2: Train the Model with Ethical AI Constraints
 ### **➕ 🐍 Add a New Code Cell**
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.
-2⃣ Copy and paste the following code:
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3210a-0f70-8008-9557-
-cccb6f04276a)
+2️⃣ Copy and paste the following code:
+
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3210a-0f70-8008-9557-cccb6f04276a)
 ```python
 import torch.optim as optim # Import optimizers from PyTorch
 # Define loss function (CrossEntropyLoss for classification tasks)
@@ -164,7 +171,7 @@ running_loss += loss.item() # Accumulate loss
 print(f"Epoch {epoch+1}: Loss {running_loss:.4f}")
 print("Training Complete! 🚀 ")
 ```
-3⃣ **Click Run (▶) and check the output!**
+3️⃣ **Click Run (▶) and check the output!**
 ✅ Training Complete! Your Vision Transformer model has been trained for 5 epochs. 🚀 📊 🎉
 🎯 Challenge: What if you train longer—or too long? Try doubling the number of epochs or
 increasing the batch size. Does your model actually get better… or worse? 🤔 📉
@@ -174,7 +181,7 @@ increasing the batch size. Does your model actually get better… or worse? 🤔
 ### Evaluate Model Performance Across Demographics
 ### **➕ 🐍 Add a New Code Cell**
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.
-2⃣ Copy and paste the following code:
+2️⃣ Copy and paste the following code:
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/
 67d3213c-6f40-8008-8452-6177d208a5a4)
 ```python
@@ -212,7 +219,7 @@ fairness_results = evaluate_fairness(y_pred, y_true, sensitive_attr)
 # Print fairness evaluation results
 print("Fairness Evaluation Results:", fairness_results)
 ```
-3⃣ **Click Run (▶) and check the output!**
+3️⃣ **Click Run (▶) and check the output!**
 ✅ Fairness evaluation complete! You should now see accuracy metrics per sensitive attribute
 group. 📊 ⚖ 🎉
 ---
@@ -238,3 +245,4 @@ Thanks for completing this workshop!🎆
 We'd love to hear what you think so we can make future workshops even better. 💡
 📌 **[Survey link]**
 ---
+***
