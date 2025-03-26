@@ -245,10 +245,8 @@ group. 📊 ⚖ 🎉
 - [Project Jupyter Documentation](https://docs.jupyter.org/en/latest/)
 - [Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two
 green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)<br>
-- [Responsible AI by Microsoft](https://learn.microsoft.com/en-us/training/modules/embraceresponsible-
-ai-principles-practices/)
-- [ACCESS CI](https://access-ci.org/) (Free access to HPC for all using the Advanced
-Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS) U.S. government
+- [Responsible AI by Microsoft](https://learn.microsoft.com/en-us/training/modules/embraceresponsible-ai-principles-practices/)
+- [ACCESS CI](https://access-ci.org/)(Free access to HPC for all using the Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS) U.S. government
 program)
 🚀 Keep learning and see you at the next workshop! 🎉
 
@@ -256,7 +254,10 @@ program)
 
 ### 📝 Workshop Feedback Survey
 Thanks for completing this workshop!🎆
+
 We'd love to hear what you think so we can make future workshops even better. 💡
+
 📌 **[Survey link]**
----
-***
+
+
+
