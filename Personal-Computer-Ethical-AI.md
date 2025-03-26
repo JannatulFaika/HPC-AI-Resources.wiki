@@ -22,7 +22,9 @@ By the end of this session, you'll know how to **detect bias in AI, make AI more
 **🔍 Example: AI in Hiring 👨‍💼👩‍💼**
  - A company uses **AI** to **screen job applications**. But the AI was trained on past hiring data, where the company mostly hired men.
  - Now, the AI **unfairly rejects female applicants** because it learned from biased data.
+
 ❌ **Problem**: The AI is **unethical** because it reinforces discrimination.
+
 **✅ Solution:**
 
  - Train the AI with **diverse** data, including men and women applicants.
