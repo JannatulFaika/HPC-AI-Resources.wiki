@@ -1,15 +1,18 @@
 # 🚀 ✨ HPC: Ethical AI & Future Trends! 🌟 ✨
 ## 🎯 **Goal**
-📊 Learn how to develop **Ethical AI** models while leveraging **High-Performance
-Computing (HPC)** for large-scale training. We will use **The LAION-5B dataset**, one of the
-largest open-source image-text datasets, requiring HPC resources for ethical AI model training
-and analysis. 🚀
+
+📊 Learn how to develop **Ethical AI** models while leveraging **High-Performance Computing (HPC)** for large-scale training. We will use **The LAION-5B dataset**, one of the largest open-source image-text datasets, requiring HPC resources for ethical AI model trainingand analysis. 🚀
+
+---
+
 ## 📌 **What You Will Learn** 🧠 💡
+
 ✅ Understanding **Ethical AI** and its challenges (bias, fairnes, explainability) 🤖 <br>
 ✅ Exploring **HPC** as a solution for training large AI models responsibly 💻 <br>
 ✅ Training AI models on large-scale datasets using **multi-GPU HPC clusters** 🏗 <br>
 ✅ Evaluating AI fairness, transparency, and accountability 🔍 <br>
 ✅ Future trends in Ethical AI and responsible AI development 🌍 <br>
+
 ---
 ## 📚 **1. Key Terminologies in Ethical AI & HPC** 🔑
 ### 🌍 **Ethical AI**
@@ -30,23 +33,27 @@ distributing computations across GPUs and multiple nodes.
 - **Explainable AI (XAI)**: Making AI decision-making understandable.
 - **Regulatory Frameworks**: EU AI Act, AI Ethics Guidelines from NIST, UNESCO.
 - **Sustainable AI**: Reducing AI’s carbon footprint through efficient HPC utilization.
+
 ---
+
 ## 🔍 **2: Access HPC Terminal via JupyterHub**
-1⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at
+1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at
 CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS
 CI](https://allocations.access-ci.org/get-your-first-project) program, which provides free access
 to computing tools like Jupyter for classroom use.<br>
-2⃣ Click **CI Logon** to log in using your school account.<br>
-3⃣ Select the GPU model that best fits your needs.<br>
-4⃣ After logging in, Welcome to JupyterLab.<br>
+2️⃣ Click **CI Logon** to log in using your school account.<br>
+3️⃣ Select the GPU model that best fits your needs.<br>
+4️⃣ After logging in, Welcome to JupyterLab.<br>
 ✅ You're ready to go!
+
 ---
+
 ## 🔍 **3. Hands-on: Loading a Large Dataset on HPC**
 We will use CSUSB’s High-Performance Computing (HPC) system to run our AI code. Follow
 these steps to access JupyterHub on HPC.
 ## 🚀 **Step 1**: Log In to HPC with CI Logon 🔐
 Let’s get you authenticated! Here’s how:
-1⃣ Go to the CI Logon Portal
+1️⃣ Go to the CI Logon Portal
 - Open [CI Logon](https://csusb-hpc.nrp-nautilus.io/) in your browser.
 - Click Sign in with CILogon
 2⃣ Select Your Identity Provider & Log In
@@ -55,7 +62,7 @@ Let’s get you authenticated! Here’s how:
 - Click Log On to proceed. 🚀
 ## 🖥 **Step 2**: Launch Your JupyterHub Server
 Your HPC Jupyter environment is ready—let’s start coding!
-1⃣ Check Out the Launcher Page
+1️⃣ Check Out the Launcher Page
 - You’ll see several options like:
 - Notebook: Start a Jupyter Notebook (e.g., Python 3 🐍 ).
 - Console: Open a Python console for quick commands 📟 .
@@ -74,7 +81,7 @@ We are working with **huge datasets** that require powerful GPUs for efficient c
 - Used for training **vision-language models** like CLIP.
 - Demands **high memory and computational power** for data processing.
 ### **➕ 🐍 Add a New Code Cell**
-1⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.
+1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.
 2⃣ Copy and paste the following code:
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d32091-ab88-8008-8f6de022ed28c630)
 ```python
@@ -112,7 +119,7 @@ LAION-5B dataset. 🖼 📊 🎉
 ## 🏗 **3. Building and Training a Deep Learning Model for Ethical AI**
 ## 🚀 Step 1: Define a Bias-Aware Vision Transformer (ViT) Model
 ### **➕ 🐍 Add a New Code Cell**
-1⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.
+1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.
 2⃣ Copy and paste the following code:
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d320de-a97c-8008-8699-
 cb158b0c191c)
@@ -132,7 +139,7 @@ print("Bias-aware Vision Transformer Model Loaded! 🚀 ")
 classification. 🚀 🎉
 ## 🚀 Step 2: Train the Model with Ethical AI Constraints
 ### **➕ 🐍 Add a New Code Cell**
-1⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.
+1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.
 2⃣ Copy and paste the following code:
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3210a-0f70-8008-9557-
 cccb6f04276a)
@@ -166,7 +173,7 @@ increasing the batch size. Does your model actually get better… or worse? 🤔
 ## 🏆 **4. Evaluating Model Fairness & Bias Mitigation**
 ### Evaluate Model Performance Across Demographics
 ### **➕ 🐍 Add a New Code Cell**
-1⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.
+1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.
 2⃣ Copy and paste the following code:
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/
 67d3213c-6f40-8008-8452-6177d208a5a4)
