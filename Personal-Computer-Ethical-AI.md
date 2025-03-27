@@ -75,7 +75,7 @@ print(df)
 
 2️⃣ Copy and paste the following code into the new code cell.
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31f5a-6238-8008-99db-10aa00f80011)
+🔗 [ChatGPT prompt for generating the code](https://chatgpt.com/share/67e4cb6e-9a70-800e-b36f-f93ddc9a2170)
 
 ```
 from sklearn.tree import DecisionTreeClassifier
@@ -99,6 +99,8 @@ predictions = model.predict(test_data)
 for i, gender in enumerate(['Male', 'Female']):
     print(f"AI Prediction for {gender}: {'Hired' if predictions[i] == 1 else 'Rejected'}")
 ```
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31f5a-6238-8008-99db-10aa00f80011)
+
 3️⃣ Click Run (▶) and check the output!
 
 ✅ The AI continues to reject females because it learned from biased data.
