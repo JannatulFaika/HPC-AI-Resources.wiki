@@ -114,7 +114,7 @@ Now, let’s train AI with fair data by balancing the dataset.
 
 2️⃣ Copy and paste the following into the new code cell.
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31f71-a3b0-8008-90d9-ec15fae52e3a)
+🔗 [ChatGPT prompt for generating the code](https://chatgpt.com/share/67e4d460-f3bc-800e-b97c-7a1fcd96b0c1)
 
 ```
 # Create a fair dataset (equal male & female hiring)
@@ -135,6 +135,8 @@ fair_predictions = model.predict(test_data)
 for i, gender in enumerate(['Male', 'Female']):
     print(f"AI Prediction for {gender} (Fair AI): {'Hired' if fair_predictions[i] == 1 else 'Rejected'}")
 `````
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31f71-a3b0-8008-90d9-ec15fae52e3a)
+
 3️⃣ Click Run (▶) and check the output!
 
 ✅ Now, AI should treat males and females fairly! 🎉
