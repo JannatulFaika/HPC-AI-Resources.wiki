@@ -377,8 +377,7 @@ apps. 📱 ✨ 🎉
 
 - ✅  Apply AI to real-world app descriptions 🏗 
 
-🚀  **Next Workshop:** [📚  LLM + RAG (AI-Powered Search)](https://github.com/DrAlzahrani/
-HPC-AI-Resources/wiki/hpc-llm-rag)
+🚀  **Next Workshop:** [📚  LLM + RAG (AI-Powered Search)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-llm-rag)
 
 ### 🔗  Additional Resources 📚 
 
@@ -389,11 +388,9 @@ HPC-AI-Resources/wiki/hpc-llm-rag)
 ⚠ **Warning:** Please use only the two green buttons (“Previous” and “Next”) to navigate the 
 tutorial. Avoid clicking on other links to prevent being redirected to ads.     
 
-- [CSUSB: High-Performance Computing (HPC) Resources](https://www.csusb.edu/faculty-
-center-for-excellence/idat/high-performance-computing)   
+- [CSUSB: High-Performance Computing (HPC) Resources](https://www.csusb.edu/faculty-center-for-excellence/idat/high-performance-computing)   
 
-- [Microsoft Learn: Introduction to large language models](https://learn.microsoft.com/en-us/
-training/modules/introduction-large-language-models/)
+- [Microsoft Learn: Introduction to large language models](https://learn.microsoft.com/en-us/training/modules/introduction-large-language-models/)
 
 🎉  **Keep exploring AI, and see you at the next workshop!** 🚀 
 
@@ -404,5 +401,4 @@ training/modules/introduction-large-language-models/)
 Thanks for completing this workshop!🎆 
 
 We'd love to hear what you think so we can make future workshops even better. 💡 
-📌  **[Survey link](https://docs.google.com/forms/d/e/
-1FAIpQLSfqnVP2EwGiwS1RLEvOUH8po0QTlQngSONuWELZ6d-YV5ulyg/viewform)**
+📌  **[Survey link](https://docs.google.com/forms/d/e/1FAIpQLSfqnVP2EwGiwS1RLEvOUH8po0QTlQngSONuWELZ6d-YV5ulyg/viewform)**
