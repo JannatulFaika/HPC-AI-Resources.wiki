@@ -85,8 +85,7 @@ predicting words based on context.
 
 2⃣  Copy and paste the following code into the new code cell.  
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/
-67caf38c-8f0c-8004-9dff-1b2441a14b83)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83)
 
 ```python
 
@@ -110,8 +109,7 @@ from transformers import pipeline
 
 2⃣  Copy and paste the following code into the new code cell.  
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67caf3f2-c6ac-8004-a5d5-
-a34e8a75b783)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67caf3f2-c6ac-8004-a5d5-a34e8a75b783)
 ```python
 
 # Define the task as text generation
@@ -141,8 +139,7 @@ generator = pipeline(task, model=model_name)
 
 2⃣  Copy and paste the following code into the new code cell.  
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67caf460-e874-8004-
-a418-040789cda3cf)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67caf460-e874-8004-a418-040789cda3cf)
 
 ```python
 
@@ -189,8 +186,7 @@ start with “In a haunted bakery...” or “The cat who ruled the internet...�
 
  
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67caf4c1-cfe4-8004-
-b55c-20ed9f92f25c)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67caf4c1-cfe4-8004-b55c-20ed9f92f25c)
 
 ```python
 
@@ -248,8 +244,7 @@ given context. 🤖 🎉
 - ✅  Use LLMs for question answering 💬 
 - ✅  Work with Hugging Face models 🤖 
 
-🚀  **Next Workshop:** [📚  LLM + RAG (AI-Powered Search)](https://github.com/DrAlzahrani/
-HPC-AI-Resources/wiki/personal-computer-llm-rag)
+🚀  **Next Workshop:** [📚  LLM + RAG (AI-Powered Search)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-llm-rag)
 
 ### 🔗  Additional AI Resources 📚 
 
@@ -260,8 +255,7 @@ green buttons “Previous” and “Next” to navigate the tutorial and avoid a
 
 - [AI for Beginners (Microsoft)](https://microsoft.github.io/AI-For-Beginners/?id=other-curricula)
 
-- [What is LLM (Large Language Model)?](https://aws.amazon.com/what-is/large-language-
-model/)
+- [What is LLM (Large Language Model)?](https://aws.amazon.com/what-is/large-language-model/)
 
 🎉  Keep learning AI, and see you at the next workshop! 🚀 
 
@@ -273,7 +267,6 @@ Thanks for completing this workshop!🎆
 
 We'd love to hear what you think so we can make future workshops even better. 💡 
 
-📌  **[Survey link](https://docs.google.com/forms/d/e/
-1FAIpQLSfqnVP2EwGiwS1RLEvOUH8po0QTlQngSONuWELZ6d-YV5ulyg/viewform)**
+📌  **[Survey link](https://docs.google.com/forms/d/e/1FAIpQLSfqnVP2EwGiwS1RLEvOUH8po0QTlQngSONuWELZ6d-YV5ulyg/viewform)**
 
 ---
