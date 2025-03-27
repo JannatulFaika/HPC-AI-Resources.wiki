@@ -123,22 +123,46 @@ print(output)
 
 2⃣  Copy and paste the following code into the new code cell.  
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67caf3f2-c6ac-8004-a5d5-a34e8a75b783)
+🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/c/67e4ecab-c668-800b-bb30-77207df97027)
 ```python
 
-# Define the task as text generation
+# First, we need to install the transformers and torch libraries if they are not already installed.
+# Uncomment and run the following line if you haven't installed them:
+# !pip install transformers torch
 
-task = 'text-generation'
+# Import necessary libraries
+from transformers import GPT2LMHeadModel, GPT2Tokenizer
 
-# Specify the model to be used
+# Step 1: Load the pre-trained GPT-2 model and tokenizer
+# GPT2Tokenizer is used for encoding input text and GPT2LMHeadModel is used for text generation.
 
-model_name = 'gpt2'
+# Load pre-trained GPT-2 tokenizer
+tokenizer = GPT2Tokenizer.from_pretrained("gpt2")
 
-# Load the pre-trained model for text generation
+# Load pre-trained GPT-2 model
+model = GPT2LMHeadModel.from_pretrained("gpt2")
 
-generator = pipeline(task, model=model_name)
+# Step 2: Encode the input text
+# Tokenize the input text using the tokenizer. 
+# The model expects input in tokenized form, so the text is converted into token IDs.
+input_text = "Once upon a time, there was a brave knight"
+input_ids = tokenizer.encode(input_text, return_tensors='pt')
+
+# Step 3: Generate text using the model
+# The model generates a continuation of the input text based on the provided input.
+# Here, 'max_length' specifies the maximum length of the generated text.
+output = model.generate(input_ids, max_length=100, num_return_sequences=1, no_repeat_ngram_size=2, top_p=0.95, temperature=0.7)
+
+# Step 4: Decode the generated output
+# After the model generates the token IDs, we decode them back to text.
+generated_text = tokenizer.decode(output[0], skip_special_tokens=True)
+
+# Step 5: Display the generated text
+print("Generated text:\n", generated_text)
+
 
 ```
+  [ChatGPT explanation for the code](https://chatgpt.com/c/67e4ed8a-b0ac-800b-b172-17a1492d822c)
 
 3⃣  **Click Run (▶) and check the output!** 
 
@@ -153,29 +177,44 @@ generator = pipeline(task, model=model_name)
 
 2⃣  Copy and paste the following code into the new code cell.  
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67caf460-e874-8004-a418-040789cda3cf)
+🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/c/67e4ee56-88e0-800b-8656-4d8d0e89c2bf)
 
 ```python
 
+# Install the necessary libraries (uncomment if not installed)
+# !pip install transformers torch
+
+# Import required libraries from Hugging Face's transformers
+from transformers import GPT2LMHeadModel, GPT2Tokenizer
+
 # Define the input text prompt
+input_prompt = "Once upon a time in a land far away"
 
-prompt_text = "Once upon a time, in a faraway land, there was a magical forest."
+# Set the maximum length for the generated text
+max_length = 100  # You can adjust this to control the length of the output text
 
-# Set the maximum length for generated text
+# Load the pre-trained GPT-2 model and tokenizer
+# GPT-2 is a popular language model trained by OpenAI
+tokenizer = GPT2Tokenizer.from_pretrained("gpt2")
+model = GPT2LMHeadModel.from_pretrained("gpt2")
 
-max_length = 100
+# Encode the input text prompt into tokens that the model understands
+# This converts the input string into a format that can be fed into the model
+input_ids = tokenizer.encode(input_prompt, return_tensors='pt')
 
-# Generate text based on the given prompt
+# Generate text using the model based on the input prompt
+# 'max_length' specifies the maximum length of the output sequence (including the input prompt)
+generated_output = model.generate(input_ids, max_length=max_length, num_return_sequences=1, no_repeat_ngram_size=2, temperature=0.7)
 
-output = generator(prompt_text, max_length=max_length)
+# Decode the generated tokens back into human-readable text
+# This step converts the token IDs back into a string
+generated_text = tokenizer.decode(generated_output[0], skip_special_tokens=True)
 
-# Extract and print the generated text
-
-generated_text = output[0]['generated_text']
-
-print(generated_text)
+# Print the generated text
+print("Generated Text:\n", generated_text)
 
 ```
+[ChatGPT explanation for the code](https://chatgpt.com/c/67e4eea8-1084-800b-a745-cb7a37aa9387)
 
 3⃣  **Click Run (▶) and check the output!** 
 
@@ -200,47 +239,41 @@ start with “In a haunted bakery...” or “The cat who ruled the internet...�
 
  
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67caf4c1-cfe4-8004-b55c-20ed9f92f25c)
+🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/c/67e4ef50-c960-800b-9a0d-ab1c5cebc1c8)
 
 ```python
 
-# Define the task as question answering
+# Step 1: Install necessary libraries (if not installed yet)
+# You can run these commands in your terminal or Jupyter notebook cell
+# !pip install transformers torch
 
-task_qa = 'question-answering'
+# Step 2: Import necessary libraries
+from transformers import pipeline
 
-# Specify the model to be used
+# Step 3: Load the question-answering pipeline using the 'distilbert-base-uncased-distilled-squad' model
+qa_pipeline = pipeline("question-answering", model="distilbert-base-uncased-distilled-squad")
 
-qa_model_name = 'distilbert-base-uncased-distilled-squad'
-
-# Load the pre-trained model for question answering
-
-qa_pipeline = pipeline(task_qa, model=qa_model_name)
-
-# Define the context for the question
-
-context_text = """
-
-Hugging Face is a company that provides tools and models for natural language processing.
-
-Their library, Transformers, is widely used in AI.
-
+# Step 4: Define the context (the passage that contains information to answer the question)
+context = """
+Hugging Face is a company that focuses on Natural Language Processing (NLP). They have developed a popular library called transformers, 
+which provides pre-trained models for various NLP tasks, including text generation, sentiment analysis, and question answering. 
+Hugging Face aims to democratize AI by making these models accessible to the wider community.
 """
 
-# Define the question
+# Step 5: Define the question you want to ask
+question = "What does Hugging Face do?"
 
-question_text = "What does Hugging Face do?"
+# Step 6: Use the QA pipeline to answer the question based on the context
+answer = qa_pipeline(question=question, context=context)
 
-# Use the model to answer the question based on the context
-
-result = qa_pipeline(question=question_text, context=context_text)
-
-# Extract and print the answer
-
-answer_text = result['answer']
-
-print("Answer:", answer_text)
+# Step 7: Print the answer
+print(f"Question: {question}")
+print(f"Answer: {answer['answer']}")
 
 ```
+
+[ChatGPT explanation for the code](https://chatgpt.com/c/67e4efa3-ac7c-800b-a8ec-1bcc84fd3fd9)
+
 
 3⃣  **Click Run (▶) and check the output!** 
 
