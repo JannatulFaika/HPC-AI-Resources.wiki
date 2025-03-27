@@ -85,7 +85,7 @@ We are working with **huge datasets** that require powerful GPUs for efficient c
 
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d32091-ab88-8008-8f6de022ed28c630)
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4be06-2934-800e-8b42-dd0248dff7cb)
 
 ```python
 import torch # Import PyTorch for tensor operations and model training
@@ -115,6 +115,7 @@ pin_memory=True # Optimize memory usage when using a GPU
 # Print dataset statistics
 print(f"Dataset Loaded: LAION-5B with {len(train_dataset)} images")
 ```
+🔗 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67d32091-ab88-8008-8f6de022ed28c630)         
 3️⃣ **Click Run (▶) and check the output!**
 
 ✅ Dataset Loaded Successfully! You should now see the number of images available in the
