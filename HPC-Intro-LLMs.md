@@ -95,7 +95,7 @@ credentials.
 
     
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4f062-0e94-800b-ab6b-aaf91f1bc009)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e5022a-b808-800b-b70c-794ee6bc8662)
 
 ```bash
 
