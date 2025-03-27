@@ -294,8 +294,7 @@ automatically.
 
 2⃣  Copy and paste the following code:  
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/
-67cb1863-4454-8004-844c-41cb9b1f197e)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4fb2c-3818-800b-89b4-8c7d4fbb336f)
 
 3⃣  Extract app names and format them into prompts:
 
@@ -311,7 +310,12 @@ app_descriptions = [f"{str(app)} is an app that " for app in app_names]
 
 ```
 
+[ChatGPT explanation for the code](https://chatgpt.com/c/67e4fb8f-7a20-800b-beb9-e9bc9bca394e)
+
+
 4⃣  Use GPT-2 to generate descriptions for each app:
+
+[ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4fbef-b390-800b-aec4-02123fd18d80)
 
 ```python
 
@@ -328,8 +332,12 @@ max_description_tokens = 50
 outputs = generator(selected_apps, max_new_tokens=max_description_tokens)  
 
 ```
+[ChatGPT explanation for the code](https://chatgpt.com/c/67e4fc13-4b50-800b-bf38-629715d071f9)
+
 
 5⃣  Print generated app descriptions:
+
+[ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4fc74-1238-800b-ac77-c793af865505)
 
 ```python
 
@@ -343,6 +351,8 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
     print(f"{app}: {generated_text}")  
 
 ```
+[ChatGPT explanation for the code](https://chatgpt.com/c/67e4fc8f-eef4-800b-a0b3-f8b658790da8)
+
 
 6⃣  **Click Run (▶) and check the output!** 
 
