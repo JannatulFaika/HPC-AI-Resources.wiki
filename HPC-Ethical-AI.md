@@ -130,7 +130,8 @@ LAION-5B dataset. 🖼 📊 🎉
 
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d320de-a97c-8008-8699-cb158b0c191c)
+
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4c0a0-c8e4-800e-86e1-bfc1701da6ef)      
 ```python
 from transformers import ViTForImageClassification, ViTFeatureExtractor # Import ViT model
 and feature extractor
@@ -142,6 +143,7 @@ model.to(device)
 # Print confirmation message
 print("Bias-aware Vision Transformer Model Loaded! 🚀 ")
 ```
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d320de-a97c-8008-8699-cb158b0c191c)       
 3️⃣ **Click Run (▶) and check the output!**
 
 ✅ Bias-aware Vision Transformer Model Loaded! Your ViT model is now ready for image
