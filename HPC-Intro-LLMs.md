@@ -95,59 +95,59 @@ credentials.
 
     
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-
-df6e5b2542c1)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4f062-0e94-800b-ab6b-aaf91f1bc009)
 
 ```bash
 
-# Install essential Python libraries for data manipulation and analysis
+# Step 1: Install necessary Python libraries for data manipulation and analysis
+# Install pandas, numpy, and other essential libraries
+!pip install pandas numpy scipy scikit-learn
 
-pip install --user pandas  
+# Step 2: Install seaborn and matplotlib for data visualization
+!pip install seaborn matplotlib
 
-# Install seaborn for data visualization, useful for plotting and analyzing trends
+# Step 3: Install Kaggle API library to interact with Kaggle
+!pip install kaggle
 
-pip install --user seaborn  
+# Step 4: Set up the Kaggle API authentication
+# Make sure to upload your kaggle.json API key to the appropriate directory.
+# If you don't have a kaggle.json file, you can get it by going to:
+# https://www.kaggle.com/docs/api and generating a new API token.
 
-# Install matplotlib for creating static, animated, and interactive visualizations
+# You need to add your Kaggle API credentials (kaggle.json) to the system path
+import os
+# Place your kaggle.json in the location '/root/.kaggle/kaggle.json' (for Jupyter Notebook) or your user's Kaggle directory
+os.environ['KAGGLE_CONFIG_DIR'] = '/root/.kaggle'  # Adjust path if running locally
 
-pip install --user matplotlib  
+# Step 5: Download the Google Playstore dataset from Kaggle using the Kaggle API
+# Set the dataset name for Google Playstore dataset
+dataset_name = 'google-playstore-dataset'
+# Use Kaggle API to download the dataset
+!kaggle datasets download -d 'google-playstore/google-playstore-dataset'
 
-# Install Kaggle API to download datasets directly from Kaggle into the HPC environment
+# Step 6: Unzip the downloaded dataset into a new directory
+import zipfile
 
-pip install --user kaggle  
-
-# Temporarily add Kaggle to system PATH
-
-export PATH=~/.local/bin:$PATH  
-
-# Permanently add Kaggle to system PATH
-
-echo 'export PATH=~/.local/bin:$PATH' >> ~/.bashrc  
-# Apply changes immediately
-
-source ~/.bashrc  
-
-# Create a new directory for dataset storage
-
-mkdir -p ~/playstore_data  
-
-# Navigate into the dataset directory
-
-cd ~/playstore_data  
-
-# Download the Google Playstore dataset from Kaggle
-
-kaggle datasets download -d gauthamp10/google-playstore-apps  
+# Define the path where the dataset will be extracted
+output_dir = 'google_playstore_data'
+# Create the directory if it doesn't exist
+if not os.path.exists(output_dir):
+    os.makedirs(output_dir)
 
 # Unzip the downloaded dataset
+with zipfile.ZipFile(f'{dataset_name}.zip', 'r') as zip_ref:
+    zip_ref.extractall(output_dir)
 
-unzip google-playstore-apps.zip  
+# Step 7: Verify the contents of the extracted dataset
+# Check the files that were extracted
+extracted_files = os.listdir(output_dir)
+print(f'Files extracted: {extracted_files}')
 
-# List extracted files to confirm successful download
-
-ls -lh  
+# Now the Google Playstore dataset is ready for use.
 
 ```
+
+[ChatGPT explanation for the code](https://chatgpt.com/c/67e4f0e3-2148-800b-951e-729f10fa2746)
 
 3⃣  **Click Run (▶) and check the output!** 
 
@@ -165,37 +165,32 @@ ls -lh
 
   
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/
-67cb1794-47c4-8004-86e4-4231aa963ed4)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4f158-1818-800b-98c7-517b42dfb42c)
 
 ```python
 
-# Import Pandas library
+# Importing the pandas library
+import pandas as pd
 
-import pandas as pd  
+# Defining the file path for the CSV file
+file_path = '~/playstore_data/Google-Playstore.csv'
 
-# Define dataset file path
+# Loading the CSV file into a Pandas DataFrame
+df = pd.read_csv(file_path)
 
-dataset_path = "~/playstore_data/Google-Playstore.csv"  
+# Displaying the first few rows of the dataset to get an overview
+print("First few rows of the dataset:")
+print(df.head())
 
-# Load dataset into a Pandas DataFrame
+# Printing the column names to understand the structure of the dataset
+print("\nColumn names in the dataset:")
+print(df.columns)
 
-playstore_df = pd.read_csv(dataset_path)  
-
-# Display the first few rows of the dataset
-
-print("Dataset Preview:")  
-
-print(playstore_df.head())  
-
-# Extract column names for reference
-column_names = playstore_df.columns.tolist()  
-
-# Print column names
-
-print("\nColumn Names:", column_names)  
 
 ```
+
+[ChatGPT explanation for the code](https://chatgpt.com/c/67e4f18e-9b44-800b-b4a8-1b615b9f9ec9)
+
 
 3⃣  **Click Run (▶) and check the output!** 
 
@@ -213,8 +208,7 @@ This step demonstrates how an LLM can generate text based on a given prompt.
 
 2⃣  Copy and paste the following code:  
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/
-67cb17fa-9d94-8004-82cf-28100b37fbdb)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4f3b6-aaa8-800b-9a48-9fdaad419a16)
 
 3⃣  import the necessary library:
 
@@ -225,8 +219,11 @@ This step demonstrates how an LLM can generate text based on a given prompt.
 from transformers import pipeline  
 
 ```
+[ChatGPT explanation for the code](https://chatgpt.com/c/67e4f495-1a58-800b-b673-e8e17a0cc144)
 
 4⃣  Load the GPT-2 model, which is a pre-trained language model:
+
+[ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4f504-ef34-800b-9884-a405bad8279a)
 
 ```python
 
@@ -243,8 +240,12 @@ model_name = "gpt2"
 generator = pipeline(task, model=model_name)  
 
 ```
+[ChatGPT explanation for the code](https://chatgpt.com/c/67e4f543-5fc4-800b-9298-2d91c54ad4d7)
+
 
 5⃣  Generate text based on a given prompt:
+
+[ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4f5a6-0448-800b-83d0-8682877726e2)
 
 ```python
 
@@ -270,6 +271,8 @@ print("Generated Story:")
 print(generated_story)  
 
 ```
+[ChatGPT explanation for the code](https://chatgpt.com/c/67e4f5c3-44a8-800b-9e06-820ff30efe13)
+
 
 6⃣  **Click Run (▶) and check the output!** 
 
