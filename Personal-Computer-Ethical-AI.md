@@ -46,7 +46,7 @@ By the end of this session, you'll know how to **detect bias in AI, make AI more
 
 2️⃣ Copy and paste the following code into the new code cell.
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31f37-7644-8008-905c-8cd700608189)
+🔗 [ChatGPT prompt for generating the code](https://chatgpt.com/share/67e4c83c-f60c-800e-a6d5-91fee5c7193e)
 
 ```
 import pandas as pd
@@ -58,6 +58,8 @@ data = {'Gender': ['Male', 'Male', 'Male', 'Male', 'Female', 'Female'],
 df = pd.DataFrame(data)
 print(df)
 ```
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31f37-7644-8008-905c-8cd700608189)
+
 3️⃣ Click Run (▶) and check the output!
 
 ✅ Notice that all males were hired, and all females were rejected—the dataset is biased!
