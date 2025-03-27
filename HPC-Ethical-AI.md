@@ -198,7 +198,7 @@ increasing the batch size. Does your model actually get better… or worse? 🤔
 2️⃣ Copy and paste the following code:
 
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3213c-6f40-8008-8452-6177d208a5a4)
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4c60e-6ebc-800e-8fd1-c66eb64875a0)      
 ```python
 import numpy as np # Import NumPy for array operations
 from sklearn.metrics import accuracy_score, confusion_matrix # Import accuracy metric and
@@ -234,6 +234,7 @@ fairness_results = evaluate_fairness(y_pred, y_true, sensitive_attr)
 # Print fairness evaluation results
 print("Fairness Evaluation Results:", fairness_results)
 ```
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3213c-6f40-8008-8452-6177d208a5a4)    
 3️⃣ **Click Run (▶) and check the output!**
 
 ✅ Fairness evaluation complete! You should now see accuracy metrics per sensitive attribute
