@@ -117,23 +117,46 @@ Now, let’s train AI with fair data by balancing the dataset.
 🔗 [ChatGPT prompt for generating the code](https://chatgpt.com/share/67e4d460-f3bc-800e-b97c-7a1fcd96b0c1)
 
 ```
-# Create a fair dataset (equal male & female hiring)
-fair_data = {'Gender': ['Male', 'Male', 'Male', 'Female', 'Female', 'Female'],
-             'Hired': [1, 1, 0, 1, 1, 0]}  
+import pandas as pd
+from sklearn.model_selection import train_test_split
+from sklearn.linear_model import LogisticRegression
+from sklearn.preprocessing import LabelEncoder
 
-df_fair = pd.DataFrame(fair_data)
-df_fair['Gender'] = df_fair['Gender'].map({'Male': 0, 'Female': 1})
+# Create a dataset with equal male and female outcomes
+data = {
+    'Gender': ['Male', 'Female', 'Male', 'Female', 'Male', 'Female', 'Male', 'Female'],
+    'Hired': [1, 0, 1, 0, 1, 0, 0, 1]  # Example hiring outcomes
+}
 
-# Train AI on fair data
-X_fair = df_fair[['Gender']]
-y_fair = df_fair['Hired']
-model.fit(X_fair, y_fair)
+# Convert the dataset into a DataFrame
+df = pd.DataFrame(data)
 
-# Test again
-fair_predictions = model.predict(test_data)
+# Encode the 'Gender' column to numeric values (Male=0, Female=1)
+le = LabelEncoder()
+df['Gender'] = le.fit_transform(df['Gender'])
 
-for i, gender in enumerate(['Male', 'Female']):
-    print(f"AI Prediction for {gender} (Fair AI): {'Hired' if fair_predictions[i] == 1 else 'Rejected'}")
+# Split the dataset into features and target variable
+X = df[['Gender']]  # Features (Gender)
+y = df['Hired']     # Target variable (Hired or Rejected)
+
+# Split the data into training and testing sets (80% train, 20% test)
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
+
+# Initialize and train a Logistic Regression model
+model = LogisticRegression()
+model.fit(X_train, y_train)
+
+# Make predictions on the test set
+y_pred = model.predict(X_test)
+
+# Decode the predictions back to 'Male' and 'Female' using LabelEncoder
+gender_pred = le.inverse_transform(X_test['Gender'])
+
+# Print prediction results for each individual in the test dataset
+for gender, pred in zip(gender_pred, y_pred):
+    outcome = 'Hired' if pred == 1 else 'Rejected'
+    print(f'{gender} predicted to be {outcome}')
+
 `````
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31f71-a3b0-8008-90d9-ec15fae52e3a)
 
