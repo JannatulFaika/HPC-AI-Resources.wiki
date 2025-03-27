@@ -85,15 +85,29 @@ predicting words based on context.
 
 2⃣  Copy and paste the following code into the new code cell.  
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83)
-
+🔗 [ChatGPT prompt for generating the code](https://chatgpt.com/c/67e4ebd8-8284-800b-be6c-7361af0c9db4) 
 ```python
 
-# Import pipeline from Hugging Face for easy LLM use
+# Import the pipeline function from the transformers library
+from transformers import pipeline
 
-from transformers import pipeline  
+# Load a pre-trained text generation pipeline
+# The 'text-generation' pipeline uses a model like GPT-2 by default
+text_generator = pipeline("text-generation")
+
+# Define a prompt for text generation
+prompt = "Once upon a time, in a distant kingdom,"
+
+# Generate text based on the prompt
+# The max_length parameter controls the output length
+output = text_generator(prompt, max_length=50)
+
+# Print the generated text
+print(output)
+  
 
 ```
+[ChatGPT explanation for the code](https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83)
 
 3⃣  **Click Run (▶) and check the output!** 
 
