@@ -158,7 +158,7 @@ for gender, pred in zip(gender_pred, y_pred):
     print(f'{gender} predicted to be {outcome}')
 
 `````
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31f71-a3b0-8008-90d9-ec15fae52e3a)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/c/67e4d920-c390-800b-96a2-df4cce72950a)
 
 3️⃣ Click Run (▶) and check the output!
 
