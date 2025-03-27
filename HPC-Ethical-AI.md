@@ -155,7 +155,7 @@ classification. 🚀 🎉
 2️⃣ Copy and paste the following code:
 
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3210a-0f70-8008-9557-cccb6f04276a)
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4c1a7-c110-800e-a594-c85cf436b285)    
 ```python
 import torch.optim as optim # Import optimizers from PyTorch
 # Define loss function (CrossEntropyLoss for classification tasks)
@@ -177,6 +177,7 @@ running_loss += loss.item() # Accumulate loss
 print(f"Epoch {epoch+1}: Loss {running_loss:.4f}")
 print("Training Complete! 🚀 ")
 ```
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3210a-0f70-8008-9557-cccb6f04276a)      
 3️⃣ **Click Run (▶) and check the output!**
 
 ✅ Training Complete! Your Vision Transformer model has been trained for 5 epochs. 🚀 📊 🎉
