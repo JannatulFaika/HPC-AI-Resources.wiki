@@ -85,7 +85,7 @@ predicting words based on context.
 
 2⃣  Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt for generating the code](https://chatgpt.com/c/67e4ebd8-8284-800b-be6c-7361af0c9db4) 
+🔗 [ChatGPT prompt for generating the code](https://chatgpt.com/share/67e505fd-7298-800b-a710-446755328d7b) 
 ```python
 
 # Import the pipeline function from the transformers library
@@ -107,7 +107,7 @@ print(output)
   
 
 ```
-[ChatGPT explanation for the code](https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67e50651-e450-800b-a6ec-5d841f743c62)
 
 3⃣  **Click Run (▶) and check the output!** 
 
