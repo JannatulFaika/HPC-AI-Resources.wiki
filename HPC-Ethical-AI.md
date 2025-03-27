@@ -37,7 +37,7 @@ distributing computations across GPUs and multiple nodes.
 
 ---
 
-## 🔍 **2: Access HPC Terminal via JupyterHub**
+## 🔍 **2. Access HPC Terminal via JupyterHub**
 1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at
 CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS
 CI](https://allocations.access-ci.org/get-your-first-project) program, which provides free access
