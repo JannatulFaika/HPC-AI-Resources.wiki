@@ -115,7 +115,8 @@ pin_memory=True # Optimize memory usage when using a GPU
 # Print dataset statistics
 print(f"Dataset Loaded: LAION-5B with {len(train_dataset)} images")
 ```
-🔗 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67d32091-ab88-8008-8f6de022ed28c630)         
+🔗 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67d32091-ab88-8008-8f6de022ed28c630)   
+       
 3️⃣ **Click Run (▶) and check the output!**
 
 ✅ Dataset Loaded Successfully! You should now see the number of images available in the
@@ -143,7 +144,8 @@ model.to(device)
 # Print confirmation message
 print("Bias-aware Vision Transformer Model Loaded! 🚀 ")
 ```
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d320de-a97c-8008-8699-cb158b0c191c)       
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d320de-a97c-8008-8699-cb158b0c191c) 
+      
 3️⃣ **Click Run (▶) and check the output!**
 
 ✅ Bias-aware Vision Transformer Model Loaded! Your ViT model is now ready for image
@@ -177,7 +179,8 @@ running_loss += loss.item() # Accumulate loss
 print(f"Epoch {epoch+1}: Loss {running_loss:.4f}")
 print("Training Complete! 🚀 ")
 ```
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3210a-0f70-8008-9557-cccb6f04276a)      
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3210a-0f70-8008-9557-cccb6f04276a)  
+    
 3️⃣ **Click Run (▶) and check the output!**
 
 ✅ Training Complete! Your Vision Transformer model has been trained for 5 epochs. 🚀 📊 🎉
@@ -234,7 +237,8 @@ fairness_results = evaluate_fairness(y_pred, y_true, sensitive_attr)
 # Print fairness evaluation results
 print("Fairness Evaluation Results:", fairness_results)
 ```
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3213c-6f40-8008-8452-6177d208a5a4)    
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3213c-6f40-8008-8452-6177d208a5a4)  
+  
 3️⃣ **Click Run (▶) and check the output!**
 
 ✅ Fairness evaluation complete! You should now see accuracy metrics per sensitive attribute
