@@ -213,7 +213,7 @@ print(f"Model is using device: {next(model.parameters()).device}")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67eb8cbe-3984-800b-b7aa-bf5171c1ef9a)
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67eb9692-8df4-800b-a7d3-ea29a125f76f)
 
 ```python
 import torch.optim as optim  # Import optimizers from PyTorch
@@ -255,7 +255,7 @@ torch.save(model.state_dict(), "ethical_vit_model.pth")
 print("Model saved to 'ethical_vit_model.pth'")
 ```
 
-🔗 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67eb8d58-eef8-800b-b584-4cb7ab98e415)
+🔗 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67eb970f-b8cc-800b-b1a4-cc9c5ff19e8b)
 
 
 3️⃣ **Click Run (▶) and check the output!** 
