@@ -154,8 +154,7 @@ generated_text = output[0]['generated_text']
 print(generated_text)
 
 ```
-[ChatGPT explanation for the code](https://chatgpt.com/share/67e508e5-540c-800b-a5fa-9a16b438b3ef)
-
+[ChatGPT explanation for the code](https://chatgpt.com/share/67eb562f-f9c8-800b-b165-956cced54d3a)
 3⃣  **Click Run (▶) and check the output!** 
 
 ✅  Text generated successfully! You should now see a creative continuation of your prompt. 
