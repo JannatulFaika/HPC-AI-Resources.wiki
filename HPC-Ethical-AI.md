@@ -2,7 +2,7 @@
 
 ## 🎯 **Goal**
 
-📊 Learn how to develop **Ethical AI** models while leveraging **High-Performance Computing (HPC)** for large-scale training. We will use **The LAION-5B dataset**, one of the largest open-source image-text datasets, requiring HPC resources for ethical AI model training and analysis. 🚀
+📊 Learn how to develop Ethical AI models while leveraging High-Performance Computing (HPC) for large-scale training. We will work with a sample multimodal dataset, representative of massive open-source image-text data, to demonstrate how HPC resources can be effectively used for ethical AI model training and analysis. 🚀
 
 
 ## 📌 **What You Will Learn** 🧠💡  
@@ -51,7 +51,7 @@
 
 ---
 
-## 🔍 **3. Hands-on: Loading a Large Dataset on HPC**
+## 🔍 **3. Hands-on: Loading a Multimodal Dataset on HPC**
 
 We will use CSUSB's High-Performance Computing (HPC) system to run our AI code. Follow these steps to access JupyterHub on HPC.
 
@@ -95,13 +95,8 @@ Your HPC Jupyter environment is ready—let's start coding!
 
 We are working with **huge datasets** that require powerful GPUs for efficient computation. 
 
-## 📂 Step 3: Load **LAION-5B**, a Massive Multimodal Dataset
+## 📂 Step 3: Load a Sample Multimodal Dataset
 
-📸 **LAION-5B**
-
-- A massive dataset with **5 billion** image-text pairs.
-- Used for training **vision-language models** like CLIP.
-- Demands **high memory and computational power** for data processing.
 
 ### **➕🐍 Add a New Code Cell**  
   
@@ -168,7 +163,7 @@ for images, labels in train_loader:
 
 ---
 
-## 🏗️ **3. Building and Training a Deep Learning Model for Ethical AI**
+## 🏗️ **4. Building and Training a Deep Learning Model for Ethical AI**
 
 ## 🚀 Step 1: Define a Bias-Aware Vision Transformer (ViT) Model
 
@@ -264,7 +259,7 @@ print("Model saved to 'ethical_vit_model.pth'")
 
 ---
 
-## 🏆 **4. Evaluating Model Fairness & Bias Mitigation**
+## 🏆 **5. Evaluating Model Fairness & Bias Mitigation**
 
 ### Evaluate Model Performance Across Demographics
 
@@ -365,7 +360,7 @@ else:
 
 ![image](https://github.com/user-attachments/assets/f6709b43-1680-4d69-9117-3555e49720ed)---
 
-## 🎉 5. **Wrap-Up & Next Steps**
+## 🎉 6. **Wrap-Up & Next Steps**
 
 🎯 Congratulations! You've just built and trained an **Ethical AI Model** using **HPC**! 🚀<br>
 
