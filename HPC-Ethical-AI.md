@@ -111,7 +111,7 @@ We are working with **huge datasets** that require powerful GPUs for efficient c
 ```python
 !pip install torch torchvision transformers sklearn numpy
 ```
-🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67eb8cbe-3984-800b-b7aa-bf5171c1ef9a)
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67eba5c2-c300-800b-9f38-04f564237b13)
 
 3️⃣ Add a new code cell and copy and paste the following code:  
 
