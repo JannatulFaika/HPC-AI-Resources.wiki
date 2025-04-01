@@ -88,24 +88,10 @@ predicting words based on context.
 🔗 [ChatGPT prompt for generating the code](https://chatgpt.com/share/67e505fd-7298-800b-a710-446755328d7b) 
 ```python
 
-# Import the pipeline function from the transformers library
-from transformers import pipeline
+# Import pipeline from Hugging Face for easy LLM use
 
-# Load a pre-trained text generation pipeline
-# The 'text-generation' pipeline uses a model like GPT-2 by default
-text_generator = pipeline("text-generation")
-
-# Define a prompt for text generation
-prompt = "Once upon a time, in a distant kingdom,"
-
-# Generate text based on the prompt
-# The max_length parameter controls the output length
-output = text_generator(prompt, max_length=50)
-
-# Print the generated text
-print(output)
+from transformers import pipeline 
   
-
 ```
 [ChatGPT explanation for the code](https://chatgpt.com/share/67e50abd-4408-800b-9f23-48e5c7f03265)
 
