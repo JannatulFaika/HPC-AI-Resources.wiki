@@ -209,7 +209,7 @@ This step demonstrates how an LLM can generate text based on a given prompt.
 
 2⃣  Copy and paste the following code:  
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e50387-b430-800b-888e-2925f23a8b7a)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb61f7-8edc-800b-bbf6-1a8cf29ffb7c)
 
 3⃣  import the necessary library:
 
@@ -220,7 +220,6 @@ This step demonstrates how an LLM can generate text based on a given prompt.
 from transformers import pipeline  
 
 ```
-[ChatGPT explanation for the code](https://chatgpt.com/share/67e503b3-a040-800b-9fe2-9b681d992351)
 
 4⃣  Load the GPT-2 model, which is a pre-trained language model:
 
@@ -241,12 +240,8 @@ model_name = "gpt2"
 generator = pipeline(task, model=model_name)  
 
 ```
-[ChatGPT explanation for the code](https://chatgpt.com/share/67e503ee-fce8-800b-9f0a-52d3aad73937)
-
 
 5⃣  Generate text based on a given prompt:
-
-[ChatGPT prompt to generate the code](https://chatgpt.com/share/67e5040f-3ddc-800b-84e0-f51e0e1bde34)
 
 ```python
 
@@ -272,7 +267,7 @@ print("Generated Story:")
 print(generated_story)  
 
 ```
-[ChatGPT explanation for the code](https://chatgpt.com/share/67e50436-4a68-800b-ba83-8932f401c0f5)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67eb626a-2720-800b-a4a0-1f4f7f831651)
 
 
 6⃣  **Click Run (▶) and check the output!** 
@@ -295,7 +290,7 @@ automatically.
 
 2⃣  Copy and paste the following code:  
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e5045a-6430-800b-a98a-9f519ed45f4d)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb63d0-c008-800b-b164-b056dd7579cc)
 
 3⃣  Extract app names and format them into prompts:
 
@@ -311,12 +306,7 @@ app_descriptions = [f"{str(app)} is an app that " for app in app_names]
 
 ```
 
-[ChatGPT explanation for the code](https://chatgpt.com/share/67e50481-8ba8-800b-adbb-d86d1c9ee51c)
-
-
 4⃣  Use GPT-2 to generate descriptions for each app:
-
-[ChatGPT prompt to generate the code](https://chatgpt.com/share/67e5049f-7f8c-800b-8209-7efdae434384)
 
 ```python
 
@@ -333,12 +323,9 @@ max_description_tokens = 50
 outputs = generator(selected_apps, max_new_tokens=max_description_tokens)  
 
 ```
-[ChatGPT explanation for the code](https://chatgpt.com/share/67e50555-aca8-800b-a92c-32957815cd46)
 
 
 5⃣  Print generated app descriptions:
-
-[ChatGPT prompt to generate the code](https://chatgpt.com/share/67e50573-af9c-800b-a59b-36574c81eb40)
 
 ```python
 
@@ -352,7 +339,7 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
     print(f"{app}: {generated_text}")  
 
 ```
-[ChatGPT explanation for the code](https://chatgpt.com/share/67e5058e-187c-800b-838d-fd5841958e8a)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67eb6438-a558-800b-9d3f-3b879acb5820)
 
 
 6⃣  **Click Run (▶) and check the output!** 
