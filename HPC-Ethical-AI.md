@@ -277,64 +277,61 @@ print("Model saved to 'ethical_vit_model.pth'")
 import numpy as np  # Import NumPy for array operations
 from sklearn.metrics import accuracy_score, confusion_matrix  # Import accuracy metric and confusion matrix
 import matplotlib.pyplot as plt  # For visualization
-
+# First, ensure we have the training dataset and number of classes
+# If train_dataset is not defined, create mock data
+try:
+    dataset_size = len(train_dataset)
+    num_classes_value = num_classes
+except NameError:
+    # If variables are not defined, create mock data instead
+    print("Warning: train_dataset or num_classes not found, using mock data instead")
+    dataset_size = 100  # 模拟数据集大小
+    num_classes_value = 2  # 模拟类别数量
 # Define a function for fairness evaluation
 def evaluate_fairness(predictions, labels, sensitive_attribute):
     """
     Evaluate fairness by computing accuracy per sensitive attribute group.
-
     Args:
     - predictions (np.array): Model-predicted class labels.
     - labels (np.array): Ground-truth class labels.
     - sensitive_attribute (np.array): Array of sensitive attributes (e.g., gender, race).
-
     Returns:
     - dict: Accuracy per unique group in the sensitive attribute.
     """
     unique_groups = np.unique(sensitive_attribute)  # Get unique sensitive groups
     group_accuracies = {}  # Dictionary to store accuracy per group
-
     for group in unique_groups:
         group_indices = (sensitive_attribute == group)  # Get indices for the current group
-        
         # Check if there are any samples for this group
         if np.sum(group_indices) > 0:
             group_accuracy = accuracy_score(
-                labels[group_indices], 
+                labels[group_indices],
                 predictions[group_indices]
             )  # Compute accuracy
             group_accuracies[group] = group_accuracy  # Store result
         else:
             group_accuracies[group] = 0.0  # No samples for this group
-            
     return group_accuracies  # Return dictionary with fairness metrics
-
 # For demonstration, let's create simulated demographic data
 # In a real scenario, this would be actual demographic information
-dataset_size = len(train_dataset)
-y_true = np.random.randint(0, num_classes, size=dataset_size)  # Create mock ground truth labels
-y_pred = np.random.randint(0, num_classes, size=dataset_size)  # Create mock predictions
-
+y_true = np.random.randint(0, num_classes_value, size=dataset_size)  # Create mock ground truth labels
+y_pred = np.random.randint(0, num_classes_value, size=dataset_size)  # Create mock predictions
 # Assign random demographic groups (representing sensitive attributes)
 # Add slight bias for demonstration purposes
-sensitive_attr = np.random.choice(["Group A", "Group B", "Group C"], size=dataset_size, 
+sensitive_attr = np.random.choice(["Group A", "Group B", "Group C"], size=dataset_size,
                                  p=[0.5, 0.3, 0.2])  # Uneven distribution
-
 # Intentionally add some bias to the predictions for demonstration
 for i in range(dataset_size):
     if sensitive_attr[i] == "Group C":
         # Make predictions for Group C worse (50% chance of being wrong)
         if np.random.random() < 0.5:
-            y_pred[i] = (y_true[i] + 1) % num_classes
-
+            y_pred[i] = (y_true[i] + 1) % num_classes_value
 # Evaluate fairness across different groups
 fairness_results = evaluate_fairness(y_pred, y_true, sensitive_attr)
-
 # Print fairness evaluation results
 print("Fairness Evaluation Results (accuracy per group):")
 for group, accuracy in fairness_results.items():
     print(f"{group}: {accuracy:.2f}")
-
 # Visualize fairness metrics
 plt.figure(figsize=(10, 6))
 groups = list(fairness_results.keys())
@@ -345,21 +342,17 @@ plt.title('Model Fairness: Accuracy Across Demographic Groups')
 plt.ylabel('Accuracy')
 plt.xlabel('Demographic Group')
 plt.grid(axis='y', linestyle='--', alpha=0.7)
-
 for i, acc in enumerate(accuracies):
     plt.text(i, acc + 0.05, f'{acc:.2f}', ha='center')
-
 plt.tight_layout()
 plt.show()
-
 # Calculate overall disparity
 max_disparity = max(accuracies) - min(accuracies)
 print(f"Maximum accuracy disparity between groups: {max_disparity:.2f}")
-
 if max_disparity > 0.1:
-    print("⚠️ Potential fairness concern: Significant accuracy disparity between groups")
+    print(":warning: Potential fairness concern: Significant accuracy disparity between groups")
 else:
-    print("✅ Model appears to be relatively fair across demographic groups")
+    print(":white_check_mark: Model appears to be relatively fair across demographic groups")
 ```
 
 3️⃣ **Click Run (▶) and check the output!** 
