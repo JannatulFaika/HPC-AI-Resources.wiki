@@ -85,7 +85,7 @@ predicting words based on context.
 
 2⃣  Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt for generating the code](https://chatgpt.com/share/67e505fd-7298-800b-a710-446755328d7b) 
+🔗 [ChatGPT prompt for generating the code](https://chatgpt.com/share/67eb5467-bc64-800b-aeaa-c7474405f39c) 
 ```python
 
 # Import pipeline from Hugging Face for easy LLM use
@@ -93,7 +93,6 @@ predicting words based on context.
 from transformers import pipeline 
   
 ```
-[ChatGPT explanation for the code](https://chatgpt.com/share/67e50abd-4408-800b-9f23-48e5c7f03265)
 
 3⃣  **Click Run (▶) and check the output!** 
 
@@ -109,7 +108,6 @@ from transformers import pipeline
 
 2⃣  Copy and paste the following code into the new code cell.  
 
-🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/share/67e507c7-a58c-800b-b183-3ec8627ee76a)
 ```python
 
 # Define the task as text generation
@@ -126,7 +124,6 @@ generator = pipeline(task, model=model_name)
 
 
 ```
-  [ChatGPT explanation for the code](https://chatgpt.com/share/67e50881-bee8-800b-9a21-45bd0cb18b95)
 
 3⃣  **Click Run (▶) and check the output!** 
 
@@ -140,8 +137,6 @@ generator = pipeline(task, model=model_name)
 1⃣  Click **+ Code** in the top left to add a new code cell.  
 
 2⃣  Copy and paste the following code into the new code cell.  
-
-🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/share/67e508c2-7e60-800b-a9ea-91b48ed3d183)
 
 ```python
 
