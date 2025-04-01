@@ -273,6 +273,8 @@ print("Model saved to 'ethical_vit_model.pth'")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
+🔗 [**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67eb9a37-ee28-800b-96fd-7087ad6124d6)
+
 ```python
 import numpy as np  # Import NumPy for array operations
 from sklearn.metrics import accuracy_score, confusion_matrix  # Import accuracy metric and confusion matrix
@@ -285,8 +287,8 @@ try:
 except NameError:
     # If variables are not defined, create mock data instead
     print("Warning: train_dataset or num_classes not found, using mock data instead")
-    dataset_size = 100  # 模拟数据集大小
-    num_classes_value = 2  # 模拟类别数量
+    dataset_size = 100  
+    num_classes_value = 2  
 # Define a function for fairness evaluation
 def evaluate_fairness(predictions, labels, sensitive_attribute):
     """
@@ -354,6 +356,8 @@ if max_disparity > 0.1:
 else:
     print(":white_check_mark: Model appears to be relatively fair across demographic groups")
 ```
+
+🔗 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67eb9ace-4a5c-800b-bde5-2df8b662e461)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
