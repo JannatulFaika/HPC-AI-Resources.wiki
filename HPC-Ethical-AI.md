@@ -176,6 +176,8 @@ for images, labels in train_loader:
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67eb9423-66d4-800b-990c-16b0dc74676f)
+
 ```python
 from transformers import ViTForImageClassification, ViTFeatureExtractor  # Import ViT model and feature extractor
 import torch.nn as nn  # Import neural network module from PyTorch
@@ -197,6 +199,8 @@ model.to(device)
 print(f"Pre-trained Vision Transformer Model Loaded with {num_classes} output classes! 🚀")
 print(f"Model is using device: {next(model.parameters()).device}")
 ```
+🔗 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67eb9488-7390-800b-b3cb-ab0024ba52e0)
+
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -208,6 +212,8 @@ print(f"Model is using device: {next(model.parameters()).device}")
     
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
+
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67eb8cbe-3984-800b-b7aa-bf5171c1ef9a)
 
 ```python
 import torch.optim as optim  # Import optimizers from PyTorch
@@ -248,6 +254,9 @@ print("Training Complete! 🚀")
 torch.save(model.state_dict(), "ethical_vit_model.pth")
 print("Model saved to 'ethical_vit_model.pth'")
 ```
+
+🔗 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67eb8d58-eef8-800b-b584-4cb7ab98e415)
+
 
 3️⃣ **Click Run (▶) and check the output!** 
 
