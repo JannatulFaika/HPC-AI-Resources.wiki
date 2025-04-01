@@ -95,59 +95,60 @@ credentials.
 
     
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e5022a-b808-800b-b70c-794ee6bc8662)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb5abb-0af8-800b-9b60-4154d5672d07)
 
 ```bash
 
-# Step 1: Install necessary Python libraries for data manipulation and analysis
-# Install pandas, numpy, and other essential libraries
-!pip install pandas numpy scipy scikit-learn
+# Install essential Python libraries for data manipulation and analysis
 
-# Step 2: Install seaborn and matplotlib for data visualization
-!pip install seaborn matplotlib
+!pip install --user pandas  
 
-# Step 3: Install Kaggle API library to interact with Kaggle
-!pip install kaggle
+# Install seaborn for data visualization, useful for plotting and analyzing trends
 
-# Step 4: Set up the Kaggle API authentication
-# Make sure to upload your kaggle.json API key to the appropriate directory.
-# If you don't have a kaggle.json file, you can get it by going to:
-# https://www.kaggle.com/docs/api and generating a new API token.
+!pip install --user seaborn  
 
-# You need to add your Kaggle API credentials (kaggle.json) to the system path
-import os
-# Place your kaggle.json in the location '/root/.kaggle/kaggle.json' (for Jupyter Notebook) or your user's Kaggle directory
-os.environ['KAGGLE_CONFIG_DIR'] = '/root/.kaggle'  # Adjust path if running locally
+# Install matplotlib for creating static, animated, and interactive visualizations
 
-# Step 5: Download the Google Playstore dataset from Kaggle using the Kaggle API
-# Set the dataset name for Google Playstore dataset
-dataset_name = 'google-playstore-dataset'
-# Use Kaggle API to download the dataset
-!kaggle datasets download -d 'google-playstore/google-playstore-dataset'
+!pip install --user matplotlib  
 
-# Step 6: Unzip the downloaded dataset into a new directory
-import zipfile
+# Install Kaggle API to download datasets directly from Kaggle into the HPC environment
 
-# Define the path where the dataset will be extracted
-output_dir = 'google_playstore_data'
-# Create the directory if it doesn't exist
-if not os.path.exists(output_dir):
-    os.makedirs(output_dir)
+!pip install --user kaggle  
+
+# Temporarily add Kaggle to system PATH
+
+!export PATH=~/.local/bin:$PATH  
+
+# Permanently add Kaggle to system PATH
+
+!echo 'export PATH=~/.local/bin:$PATH' >> ~/.bashrc 
+# Apply changes immediately
+
+!source ~/.bashrc  
+
+# Create a new directory for dataset storage
+
+!mkdir -p ~/playstore_data  
+
+# Navigate into the dataset directory
+
+!cd ~/playstore_data  
+
+# Download the Google Playstore dataset from Kaggle
+
+!kaggle datasets download -d gauthamp10/google-playstore-apps  
 
 # Unzip the downloaded dataset
-with zipfile.ZipFile(f'{dataset_name}.zip', 'r') as zip_ref:
-    zip_ref.extractall(output_dir)
 
-# Step 7: Verify the contents of the extracted dataset
-# Check the files that were extracted
-extracted_files = os.listdir(output_dir)
-print(f'Files extracted: {extracted_files}')
+!unzip google-playstore-apps.zip  
 
-# Now the Google Playstore dataset is ready for use.
+# List extracted files to confirm successful download
+
+!ls -lh  
 
 ```
 
-[ChatGPT explanation for the code](https://chatgpt.com/share/67e50288-c82c-800b-9fb7-808e9277bfb3)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67eb5e1d-9974-800b-84a7-ceec827a3e81)
 
 3⃣  **Click Run (▶) and check the output!** 
 
@@ -165,7 +166,7 @@ print(f'Files extracted: {extracted_files}')
 
   
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e50324-9ec0-800b-99cc-c6f59d7e72f1)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb5fd5-e628-800b-aec0-b30566644a25)
 
 ```python
 
@@ -189,7 +190,7 @@ print(df.columns)
 
 ```
 
-[ChatGPT explanation for the code](https://chatgpt.com/share/67e5033e-8480-800b-9a95-779cef4526b4)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67eb604e-a088-800b-aa4b-fc119455f325)
 
 
 3⃣  **Click Run (▶) and check the output!** 
