@@ -178,7 +178,7 @@ start with “In a haunted bakery...” or “The cat who ruled the internet...�
 
  
 
-🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/share/67e50bac-1818-800b-837b-f8c83ed4681f)
+🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/share/67eb57d9-0ac4-800b-87ec-c2a7ad2dfae6)
 
 ```python
 
@@ -208,7 +208,7 @@ answer_text = result['answer']
 print("Answer:", answer_text)
 ```
 
-[ChatGPT explanation for the code](https://chatgpt.com/share/67e50bcc-dfdc-800b-8776-e8b619220e63)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67eb584c-d45c-800b-9b83-046962f1dfb3)
 
 
 3⃣  **Click Run (▶) and check the output!** 
